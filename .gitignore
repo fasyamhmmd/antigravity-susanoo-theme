@@ -1,0 +1,6 @@
+# Local backups / receipts / temp logs
+*.backup
+*.tmp*
+*.log
+.DS_Store
+Thumbs.db
